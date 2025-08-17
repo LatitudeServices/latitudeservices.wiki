@@ -44,4 +44,10 @@ Provided by Nerdio
 
     Nerdio EUM Install and Configure Nerdio
 
-Traing Wrap-Up and Next Steps
+Training Wrap-Up and Next Steps
+
+---
+
+<img width="1330" height="728" alt="image" src="https://github.com/user-attachments/assets/f5acfe26-172e-4244-a2c7-032057ebd091" />
+
+
