@@ -29,6 +29,7 @@ Day 1
     Intune Enrollment
 
 Day 2
+
 4 - Azure Labs for Post Sales - Self Paced - (Latitude Instructor)
 
     AVD Lab - Build an AVD POC in Azure Lab Subscription
