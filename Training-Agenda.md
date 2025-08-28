@@ -54,7 +54,7 @@ Greenfield
 
     Azure Cloud Review Topics - (2 Hours)
 
-2 - Azure Fundamentals (AZ900) - (Latitude Instructor)
+2 - Azure Fundamentals Topics - (Latitude Instructor)
 
     ESLZ
     Tenant
@@ -64,7 +64,7 @@ Greenfield
     VNET's
     Workloads
 
-3 - AVD Content - (Latitude Instructor)
+3 - AVD Fundamentals Topics- (Latitude Instructor)
 
     Published Apps
     Desktops
