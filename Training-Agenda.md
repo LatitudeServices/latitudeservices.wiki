@@ -1,4 +1,4 @@
-[TOC]
+# Nerdio Partner Training Agenda
 
 ## Trainers:
 
