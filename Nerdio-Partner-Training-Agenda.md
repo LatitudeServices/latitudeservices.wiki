@@ -52,7 +52,7 @@ Greenfield
 
 20 Minute Break
 
-    Azure Cloud Review Topics - (2 Hours)
+    Azure Cloud Review Topics based on the ESLZ Architecture - (2 Hours)
 
 2 - Azure Fundamentals Topics - (Latitude Instructor)
 
