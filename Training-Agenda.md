@@ -2,7 +2,9 @@
 ## Trainers:
 
 Mariano Colon, (Partner SE) [mcolon@getnerdio.com](mailto:mcolon@getnerdio.com)
+
 Greg Roberson (Principal SE) [groberson@getnerdio.com](mailto:groberson@getnerdio.com)
+
 Chad Fisque (Partner Development Manager) cfrisque@getnerdio.com
 
 
