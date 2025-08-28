@@ -123,7 +123,7 @@ Training Wrap-Up and Next Steps
 
 [Nerdio Manager for Enterprise](https://nerdiocon.com/wp-content/uploads/2025/04/BRS56_AVD-and-Azure-Local-NerdioCon25-FINAL.pdf)
 
-[text](NME-CE is available through the Azure marketplace, just like the paid version. In fact, you select and install the regular version of Nerdio Manager to start with. Once installed you have three options. By clicking on the highlighted banner at the top of Nerdio Manager, you can choose to:
+### NME-CE is available through the Azure marketplace, just like the paid version. In fact, you select and install the regular version of Nerdio Manager to start with. Once installed you have three options. By clicking on the highlighted banner at the top of Nerdio Manager, you can choose to:
 
     Keep using it in trial mode: For proof-of-concept and production purposes.
 
