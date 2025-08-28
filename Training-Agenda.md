@@ -1,3 +1,20 @@
+
+## Trainers:
+
+Mariano Colon, (Partner SE) [mcolon@getnerdio.com](mailto:mcolon@getnerdio.com)
+Greg Roberson (Principal SE) [groberson@getnerdio.com](mailto:groberson@getnerdio.com)
+Chad Fisque (Partner Development Manager) cfrisque@getnerdio.com
+
+
+## Atendee List:
+
+Bob Allred – [bob.allred@rightsys.com](mailto:bob.allred@rightsys.com)
+David Reinke - [david.reinke@rightsys.com](mailto:david.reinke@rightsys.com)
+Sam Cespedes - [sam.cespedes@rightsys.com](mailto:sam.cespedes@rightsys.com)
+Kendall Huseman - [kendall.huseman@rightsys.com](mailto:kendall.huseman@rightsys.com)
+Paul Bean – [paul.bean@rightsys.com](mailto:paul.bean@rightsys.com)
+
+
 Day 1
 
 1 - Pre-Sales Selling and Positioning Nerdio Overview - Sales Led Training delivered by the Nerdio team as the kickoff.
