@@ -21,7 +21,6 @@ Day 1
 
     * Market Overview
     * Technical Selling for Technical value of Nerdio solutions
-    * Major differences b/t Latitude and AVD/Nerdio NMM and NME(2 Hours)
 
 ## Sample Nerdio Discovery Questions
 
