@@ -34,7 +34,7 @@ Day 2
 
     AVD Lab - Build an AVD POC in Azure Lab Subscription
 
-https://github.com/MicrosoftDocs/azure-docs/blob/main/articles/virtual-desktop/quickstart.md
+[Azure free account](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account)
 
 20 Minute Break
 
