@@ -116,4 +116,6 @@ Training Wrap-Up and Next Steps
 
 [ARM Template](https://github.com/ScottMetzel/NME-Azure?tab=readme-ov-file)
 
+### Nerdio Manager for Enterprise - Hybrid Azure Virtual Desktop with Azure Local
+
 [Nerdio Manager for Enterprise](https://nerdiocon.com/wp-content/uploads/2025/04/BRS56_AVD-and-Azure-Local-NerdioCon25-FINAL.pdf)
