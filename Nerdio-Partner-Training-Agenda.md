@@ -91,7 +91,7 @@ Provided by Nerdio
 
 5 - Azure Labs for Post Sales - Self Paced - (Latitude Instructor)
 
-    Nerdio NEM Lab - Build an Nerdio POC in Azure Lab Subscription
+   Nerdio NEM Lab - Build an Nerdio POC in Azure Lab Subscription
 
     Note: *GLOBAL ADMIN PERMISSIONS ARE REQUIRED* for the EntraID USer Scope Provisioning. 
 
