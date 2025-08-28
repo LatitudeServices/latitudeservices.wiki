@@ -23,6 +23,33 @@ Day 1
     Market Overview - (30-40 Minutes)
     Technical Selling for Technical value of Nerdio solutions - Major differences b/t Latitude and AVD / Nerdio NMM(2 Hours)
 
+## Sample Nerdio Discovery Questions
+
+Brownfield
+
+    Review if user has the proper perms (subs owner & global admin).
+    Validate if AD or Entra ID deployment.
+    Validate the network configuration (VNET sizing and NAT).
+    Validate the location of users and applications.
+    Make sure the client has the app installed and manuals.
+    Validate if the client has the right Microsoft licensing for what they are trying to achieve (Intune, EntraID P1/P2, Defender, O365).
+    Validate the client has enough VM quotas in the selected region.
+    Enable resource provider.
+    Ask about he application list for all the use cases.
+    Ask about the security software that has to be installed on the AVDs.
+    Ask if there are any regulations the client needs to follow.
+    Validate if any user information has to be migrated from the existing solution into Azure (Profiles and other documents).
+
+Greenfield
+
+    Validate if the client plans to use AD or EntraID as the identity provider.
+    Validate if the client has an existing Azure Tenant they want to use, or a new one has to be created.
+    Validate on which regions the users and the application servers are located, to choose the best Azure region for the deployment.
+    Ask about he application list for all the use cases.
+    Ask about the security software that has to be installed on the AVDs.
+    Ask if there are any regulations the client needs to follow.
+
+
 20 Minute Break
 
     Azure Cloud Review Topics - (2 Hours)
