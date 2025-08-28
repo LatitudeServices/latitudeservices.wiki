@@ -93,6 +93,8 @@ Provided by Nerdio
 
     Nerdio NEM Lab - Build an Nerdio POC in Azure Lab Subscription
 
+    Note: *GLOBAL ADMIN PERMISSIONS ARE REQUIRED* for the EntraID USer Scope Provisioning. 
+
 [Azure free account](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account)
 
 Training Wrap-Up and Next Steps
