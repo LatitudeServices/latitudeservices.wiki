@@ -19,8 +19,9 @@ Day 1
 
 1 - Pre-Sales Selling and Positioning Nerdio Overview - Sales Led Training delivered by the Nerdio team as the kickoff.
 
-    Market Overview - (30-40 Minutes)
-    Technical Selling for Technical value of Nerdio solutions - Major differences b/t Latitude and AVD / Nerdio NMM(2 Hours)
+    * Market Overview
+    * Technical Selling for Technical value of Nerdio solutions
+    * Major differences b/t Latitude and AVD/Nerdio NMM and NME(2 Hours)
 
 ## Sample Nerdio Discovery Questions
 
