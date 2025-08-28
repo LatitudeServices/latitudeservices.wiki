@@ -80,7 +80,7 @@ Day 2
 
 Provided by Nerdio
 
-    Technical Team - Online Training via Nerdio Training Portal (NMM)
+    Technical Team - Online Training via Nerdio Training Portal (NME)
 
     Nerdio Lab for AVD Overview
 
