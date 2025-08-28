@@ -46,6 +46,8 @@ Day 1
     EntraID's
     Intune Enrollment
 
+---
+
 Day 2
 
 4 - Nerdio NME Specific Training (Nerdio Instructor)
