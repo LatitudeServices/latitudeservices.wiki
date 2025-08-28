@@ -101,4 +101,17 @@ Training Wrap-Up and Next Steps
 
 <img width="1330" height="728" alt="image" src="https://github.com/user-attachments/assets/f5acfe26-172e-4244-a2c7-032057ebd091" />
 
+---
 
+
+## Nerdio and Azure Resources
+
+### Deploy Nerdio Manager from a Custom Template
+
+[Nerdio Manager from a Custom JSON Template](https://nmmhelp.getnerdio.com/hc/en-us/articles/26125586108557-Deploy-Nerdio-Manager-from-a-Custom-Template)
+
+[Nerdio NME nmm-live-maintenance URL](https://nmm-live-maintenance.azurewebsites.net/DeploymentTemplates/nmm_2.5.1.json)
+
+### Deploy Nerdio NME From ARM Template
+
+[ARM Template](https://github.com/ScottMetzel/NME-Azure?tab=readme-ov-file)
