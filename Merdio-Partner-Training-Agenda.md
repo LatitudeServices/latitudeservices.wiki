@@ -1,5 +1,3 @@
-# Nerdio Partner Training Agenda
-
 ## Trainers:
 
 * Mariano Colon, (Partner SE) [mcolon@getnerdio.com](mailto:mcolon@getnerdio.com)
