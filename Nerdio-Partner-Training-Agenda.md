@@ -90,11 +90,13 @@ Provided by Nerdio
 
 5 - Azure Labs for Post Sales - Self Paced - (Latitude Instructor)
 
-   Nerdio NEM Lab - Build an Nerdio POC in Azure Lab Subscription
+   Nerdio NME Lab - Build an Nerdio POC in Azure Lab Subscription
 
     Note: *GLOBAL ADMIN PERMISSIONS ARE REQUIRED* for the EntraID USer Scope Provisioning. 
 
 [Azure free account](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account)
+
+[Use the Remote Desktop client to connect to Azure Virtual Desktop](https://learn.microsoft.com/en-us/previous-versions/remote-desktop-client/connect-windows-cloud-services?tabs=windows-msrdc-msi)
 
 Training Wrap-Up and Next Steps
 
