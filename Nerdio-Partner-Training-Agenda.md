@@ -22,6 +22,8 @@ Day 1
     * Nerdio Sales and Positioning and Market Overview
     * Nerdio Technical Solutions Overview
 
+*Nerdio University  Content*
+
 [Nerdio Manager for Enterprise Foundations (NME-201) ](https://university.getnerdio.com/learn/learning-plans/3/nerdio-manager-for-enterprise-foundations-nme-201)
 
 ## Sample Nerdio Discovery Questions
