@@ -76,11 +76,9 @@ Greenfield
 
 Day 2
 
-4 - Nerdio NME Specific Training (Nerdio Instructor)
+4 - Nerdio NME Specific Training
 
-Provided by Nerdio
-
-    Technical Team - Online Training via Nerdio Training Portal (NME)
+    Nerdio Portal Overview (NME)
 
     Nerdio Lab for AVD Overview
 
