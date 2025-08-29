@@ -22,7 +22,7 @@ Day 1
     * Nerdio Sales and Positioning and Market Overview
     * Nerdio Technical Solutions Overview
 
-[Nerdio University 201 and 202](https://university.getnerdio.com/learn)
+[Nerdio University Certification Courses 201 and 202](https://university.getnerdio.com/learn)
 
 ## Sample Nerdio Discovery Questions
 
