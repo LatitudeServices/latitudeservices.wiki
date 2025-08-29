@@ -83,6 +83,8 @@ Day 2
 4 - Nerdio NME Specific Training
 
     * Nerdio Portal Overview and Demo (NME)
+          * Full Portal Walk Through
+
     * Nerdio Lab for AVD Overview
 
 ([Nerdio for Azure Virtual Desktop Deployment Made Easy!](https://r.search.yahoo.com/_ylt=AwrFPliDRrBoguInAhOXnIlQ;_ylu=c2VjA2NkLWF0dHIEc2xrA3NvdXJjZQR2dGlkA1E0MjAyNS1TRARydXJsA2h0dHBzOi8vd3d3LnlvdXR1YmUuY29tL3dhdGNoP3Y9UHd4WWlZakNXNnM-/RV=2/RE=1756411651/RO=10/RU=https%3a%2f%2fwww.youtube.com%2fwatch%3fv%3dPwxYiYjCW6s/RK=2/RS=Lp5F5xwuk9aCVESMPr55FCu6S7U-))
