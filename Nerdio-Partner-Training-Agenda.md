@@ -19,8 +19,8 @@ Day 1
 
 1 - Pre-Sales Selling and Positioning Nerdio Overview - Sales Led Training delivered by the Nerdio team as the kickoff.
 
-    * Market Overview
-    * Technical Selling for Technical value of Nerdio solutions
+    * Nerdio Sales and Positioning and Market Overview
+    * Nerdio Technical Solutions Overview
 
 ## Sample Nerdio Discovery Questions
 
