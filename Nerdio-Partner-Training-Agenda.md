@@ -15,9 +15,9 @@
 
 ---
 
-Day 1
+## Day 1
 
-1 - Pre-Sales Selling and Positioning Nerdio Overview - Sales Led Training delivered by the Nerdio team as the kickoff.
+### 1 - Pre-Sales Selling and Positioning Nerdio Overview - Sales Led Training delivered by the Nerdio team as the kickoff.
 
     * Nerdio Sales and Positioning and Market Overview
     * Nerdio Technical Solutions Overview
@@ -26,7 +26,7 @@ Day 1
 
 [Nerdio Manager for Enterprise Foundations (NME-201) ](https://university.getnerdio.com/learn/learning-plans/3/nerdio-manager-for-enterprise-foundations-nme-201)
 
-## Sample Nerdio Discovery Questions
+### Sample Nerdio Discovery Questions
 
 Brownfield
 
@@ -57,7 +57,7 @@ Greenfield
 
     Azure Cloud Review Topics based on the ESLZ Architecture
 
-2 - Azure Fundamentals Topics
+### 2 - Azure Fundamentals Topics
 
     ESLZ
     Tenant
@@ -67,7 +67,7 @@ Greenfield
     VNET's
     Workloads
 
-3 - AVD Fundamentals Topics
+### 3 - AVD Fundamentals Topics
 
     Published Apps
     Desktops
@@ -78,9 +78,9 @@ Greenfield
 
 ---
 
-Day 2
+## Day 2
 
-4 - Nerdio NME Specific Training
+### 4 - Nerdio NME Specific Training
 
     * Nerdio Portal Overview and Demo (NME)
           * Full Portal Walk Through
@@ -91,7 +91,7 @@ Day 2
 
 20 Minute Break
 
-5 - Azure Labs for Post Sales - Self Paced - (Latitude Instructor)
+### 5 - Azure Labs for Post Sales - Self Paced - (Latitude Instructor)
 
    Nerdio NME Lab - Build an Nerdio POC in Azure Lab Subscription
 
