@@ -107,6 +107,10 @@ Day 2
 
 ## Nerdio and Azure Resources
 
+### Deploy Nerdio from an Azure Workbook
+
+### Deploy Nerdio Applications into an Enviornment
+
 ### Deploy Nerdio Manager from a Custom Template
 
 [Nerdio Manager from a Custom JSON Template](https://nmmhelp.getnerdio.com/hc/en-us/articles/26125586108557-Deploy-Nerdio-Manager-from-a-Custom-Template)
