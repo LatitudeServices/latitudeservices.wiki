@@ -105,12 +105,6 @@ Day 2
 
 ---
 
-<img width="1733" height="660" alt="image" src="https://github.com/user-attachments/assets/1d53808b-af60-4be2-88a0-e839824f179a" />
-
-<img width="1330" height="728" alt="image" src="https://github.com/user-attachments/assets/f5acfe26-172e-4244-a2c7-032057ebd091" />
-
----
-
 ## Nerdio and Azure Resources
 
 ### Deploy Nerdio Manager from a Custom Template
