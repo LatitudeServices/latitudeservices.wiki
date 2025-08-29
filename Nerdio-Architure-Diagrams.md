@@ -2,7 +2,7 @@ Hi
 
 <img width="754" height="425" alt="image" src="https://github.com/user-attachments/assets/c757f211-b121-4f81-ac34-3ddb7ce1fdac" />
 
-<img width="1548" height="862" alt="image" src="https://github.com/user-attachments/assets/b5c9427a-4d37-46ca-94fb-62790f5491af" />
+<img width="754" height="425" alt="image" src="https://github.com/user-attachments/assets/b5c9427a-4d37-46ca-94fb-62790f5491af" />
 
 <img width="1664" height="944" alt="image" src="https://github.com/user-attachments/assets/14405109-8247-4ea6-a0b1-1c7a10de7c36" />
 
