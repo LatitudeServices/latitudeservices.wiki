@@ -51,9 +51,9 @@ Greenfield
 
 20 Minute Break
 
-    Azure Cloud Review Topics based on the ESLZ Architecture - (2 Hours)
+    Azure Cloud Review Topics based on the ESLZ Architecture
 
-2 - Azure Fundamentals Topics - (Latitude Instructor)
+2 - Azure Fundamentals Topics
 
     ESLZ
     Tenant
@@ -63,7 +63,7 @@ Greenfield
     VNET's
     Workloads
 
-3 - AVD Fundamentals Topics- (Latitude Instructor)
+3 - AVD Fundamentals Topics
 
     Published Apps
     Desktops
