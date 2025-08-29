@@ -101,7 +101,7 @@ Day 2
 
 [Use the Remote Desktop client to connect to Azure Virtual Desktop](https://learn.microsoft.com/en-us/previous-versions/remote-desktop-client/connect-windows-cloud-services?tabs=windows-msrdc-msi)
 
-Training Wrap-Up and Next Steps
+## Training Wrap-Up and Next Steps
 
 ---
 
