@@ -107,7 +107,6 @@ Training Wrap-Up and Next Steps
 
 ---
 
-
 ## Nerdio and Azure Resources
 
 ### Deploy Nerdio Manager from a Custom Template
