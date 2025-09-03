@@ -12,6 +12,8 @@
 * Kendall Huseman - [kendall.huseman@rightsys.com](mailto:kendall.huseman@rightsys.com) - LAT-User4
 * Paul Bean – [paul.bean@rightsys.com](mailto:paul.bean@rightsys.com) - LAT-User5
 
+LAT-Userx@lab3.nerdio.net
+
 ---
 
 ## Day 1
