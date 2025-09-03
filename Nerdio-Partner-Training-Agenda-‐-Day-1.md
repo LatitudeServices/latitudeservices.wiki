@@ -6,11 +6,11 @@
 
 ## Atendee List:
 
-* Bob Allred – [bob.allred@rightsys.com](mailto:bob.allred@rightsys.com) - LAT-User1 through LAT-User1
-* David Reinke - [david.reinke@rightsys.com](mailto:david.reinke@rightsys.com) - LAT-User1 through LAT-User2
-* Sam Cespedes - [sam.cespedes@rightsys.com](mailto:sam.cespedes@rightsys.com) - LAT-User1 through LAT-User3
-* Kendall Huseman - [kendall.huseman@rightsys.com](mailto:kendall.huseman@rightsys.com) - LAT-User1 through LAT-User4
-* Paul Bean – [paul.bean@rightsys.com](mailto:paul.bean@rightsys.com) - LAT-User1 through LAT-User5
+* Bob Allred – [bob.allred@rightsys.com](mailto:bob.allred@rightsys.com) - LAT-User1
+* David Reinke - [david.reinke@rightsys.com](mailto:david.reinke@rightsys.com) - LAT-User2
+* Sam Cespedes - [sam.cespedes@rightsys.com](mailto:sam.cespedes@rightsys.com) - LAT-User3
+* Kendall Huseman - [kendall.huseman@rightsys.com](mailto:kendall.huseman@rightsys.com) - LAT-User4
+* Paul Bean – [paul.bean@rightsys.com](mailto:paul.bean@rightsys.com) - LAT-User5
 
 ---
 
