@@ -42,3 +42,7 @@ Just like the paid version. In fact, you select and install the regular version 
     Upgrade to a paid version: For production workloads.
 
     Move to Community Edition: For private lab purposes only. Send the support team an email ([nme.support@getnerdio.com](mailto:nme.support@getnerdio.com)) with your Install ID and we will assign the Community Edition license.)
+
+### PowerShell Module: Tutorial
+
+[PowerShell Module: Tutorial](https://nmehelp.getnerdio.com/hc/en-us/articles/26124355338893-PowerShell-Module-Tutorial)
