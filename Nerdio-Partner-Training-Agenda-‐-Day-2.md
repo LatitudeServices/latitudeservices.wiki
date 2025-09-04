@@ -19,6 +19,8 @@
 
 [Azure free account](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account)
 
-[Use the Remote Desktop client to connect to Azure Virtual Desktop](https://learn.microsoft.com/en-us/previous-versions/remote-desktop-client/connect-windows-cloud-services?tabs=windows-msrdc-msi)
+[Azure Web Client](https://client.wvd.microsoft.com/arm/webclient/index.html)
+
+[Remote Desktop client to connect to Azure Virtual Desktop](https://learn.microsoft.com/en-us/previous-versions/remote-desktop-client/connect-windows-cloud-services?tabs=windows-msrdc-msi)
 
 ## Training Wrap-Up and Next Steps
