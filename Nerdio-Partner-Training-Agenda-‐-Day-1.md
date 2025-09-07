@@ -1,18 +1,3 @@
-## Trainers:
-
-* Mariano Colon, (Partner SE) - [mcolon@getnerdio.com](mailto:mcolon@getnerdio.com)
-* Greg Roberson (Principal SE) - [groberson@getnerdio.com](mailto:groberson@getnerdio.com)
-* Chad Fisque (Partner Development Manager) - cfrisque@getnerdio.com
-
-## Atendee List:
-
-* Bob Allred – [bob.allred@rightsys.com](mailto:bob.allred@rightsys.com) - LAT-User1
-* David Reinke - [david.reinke@rightsys.com](mailto:david.reinke@rightsys.com) - LAT-User2
-* Sam Cespedes - [sam.cespedes@rightsys.com](mailto:sam.cespedes@rightsys.com) - LAT-User3
-* Kendall Huseman - [kendall.huseman@rightsys.com](mailto:kendall.huseman@rightsys.com) - LAT-User4
-* Paul Bean – [paul.bean@rightsys.com](mailto:paul.bean@rightsys.com) - LAT-User5
-
-LAT-Userx@lab3.nerdio.net
 
 ---
 
